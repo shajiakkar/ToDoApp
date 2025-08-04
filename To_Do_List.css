@@ -1,0 +1,8 @@
+div{
+    height: 500px;
+    width: 800px;
+    background-color: aliceblue;
+    border: 5px solid cyan;
+    margin: auto;
+    box-shadow: inset;
+}
